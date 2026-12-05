@@ -1,0 +1,2 @@
+import animate from 'tailwindcss-animate';
+export default {darkMode:['class'],content:['./index.html','./components/**/*.{ts,tsx}', './*.tsx'],theme:{extend:{colors:Object.fromEntries(['background','foreground','primary','secondary','accent','muted','destructive','border','input','ring','popover'].map(k=>[k,k==='border'||k==='input'?'#373237':k==='foreground'?'#faf7f2':k==='primary'?'#bb292c':'#151416']))}},plugins:[animate]};
